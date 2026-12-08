@@ -28,7 +28,7 @@
 		}
 	},
 
-    "admin/services/adguardhome/Customer": {
+    "admin/services/adguardhome/customer": {
         "title": "Customer",
         "order": 20,
         "action": {
