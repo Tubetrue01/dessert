@@ -25,7 +25,6 @@ const callMkdir = rpc.declare({
     object: 'luci.filemanager',
     method: 'mkdirUpload',
     params: ["uploadPath"],
-
 });
 
 const formatMode = function (mode) {
@@ -84,17 +83,17 @@ return L.view.extend({
             E('div',
                 {
                     'class': 'cbi-section-node',
-                    'style': 'flex-direction: row; align-items: center; margin-bottom: 1rem;'
+                    'style': 'flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.75rem; padding-inline: var(--section-inset, 1.5rem); margin-bottom: 1rem;'
                 },
                 [
                     E('label', {
-                        'style': 'display: inline-block; width: 8rem; padding-inline-start: var(--section-inset, 1.5rem); margin: 0;',
+                        'style': 'display: inline-block; width: 8rem; margin: 0;',
                     }, [_('Select a file:')]),
 
                     E('input', {
                         'type': 'file',
                         'class': 'cbi-input-file',
-                        'style': 'width: 25rem;',
+                        'style': 'flex: 1 1 14rem; min-width: 0; max-width: 25rem;',
                         'change': function (ev) {
                             fileInput = ev.target.files[0];
                         }
@@ -143,17 +142,17 @@ return L.view.extend({
 
             E('div', {
                 'class': 'cbi-section-node',
-                'style': 'flex-direction: row; align-items: center; margin-bottom: 1rem;'
+                'style': 'flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.75rem; padding-inline: var(--section-inset, 1.5rem); margin-bottom: 1rem;'
             }, [
 
                 E('label', {
-                    'style': 'display: inline-block; width: 8rem; padding-inline-start: var(--section-inset, 1.5rem); margin: 0;',
+                    'style': 'display: inline-block; width: 8rem; margin: 0;',
                 }, [_('Root directory:')]),
 
                 E('input', {
                     'type': 'text',
                     'class': 'cbi-input-text',
-                    'style': 'width: 25rem;',
+                    'style': 'flex: 1 1 14rem; min-width: 0; max-width: 25rem;',
                     'change': function (ev) {
                         downloadInput = ev.target.value;
                     }

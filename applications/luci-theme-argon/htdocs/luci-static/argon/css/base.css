@@ -133,7 +133,7 @@
   --label-bg: var(--primary);
   --dropdown-text: var(--text-strong);
   --dropdown-selected-text: var(--text-strong);
-  --dropdown-selected-bg: #e8ecff;
+  --dropdown-selected-bg: #dde3ff;
   --dropdown-hover-bg: var(--surface-active);
   --sidebar-scrollbar: #f6f9fc;
   --login-panel-rgb: 244, 245, 247;
@@ -291,7 +291,7 @@
   --iface-border: 1px solid var(--separator-color);
   --badge-bg: #333;
   --label-bg: #5b5b5b;
-  --dropdown-selected-bg: var(--dark-selected-bg);
+  --dropdown-selected-bg: #434343;
   --sidebar-scrollbar: #252526;
   --login-panel-rgb: 0, 0, 0;
   --wallpaper-surface-rgb: 37, 37, 38;
@@ -430,7 +430,7 @@
     --iface-border: 1px solid var(--separator-color);
     --badge-bg: #333;
     --label-bg: #5b5b5b;
-    --dropdown-selected-bg: var(--dark-selected-bg);
+    --dropdown-selected-bg: #434343;
     --sidebar-scrollbar: #252526;
     --login-panel-rgb: 0, 0, 0;
     --wallpaper-surface-rgb: 37, 37, 38;

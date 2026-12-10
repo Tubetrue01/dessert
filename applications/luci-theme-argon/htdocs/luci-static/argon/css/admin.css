@@ -714,6 +714,7 @@ span.spinning {
   margin: 0;
   font-size: 0.95rem;
   font-weight: 600;
+  overflow-wrap: anywhere;
 }
 #maincontent > .alert-message > div:first-child > * + * {
   margin-top: 0.5rem;
@@ -735,10 +736,24 @@ span.spinning {
   border-radius: var(--radius-control);
   white-space: nowrap;
   cursor: pointer;
-  transition: opacity 0.15s ease;
+  transition: opacity 0.15s ease, background-color 0.15s ease;
 }
 #maincontent > .alert-message .btn:hover {
   opacity: 0.88;
+}
+#maincontent > .alert-message:is(.danger, .error, .warning, .success) {
+  color: var(--feedback-text, --white) !important;
+  border-color: transparent;
+}
+#maincontent > .alert-message:is(.danger, .error, .warning, .success) .btn {
+  color: var(--primary);
+  background-color: var(--white);
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.16);
+}
+#maincontent > .alert-message:is(.danger, .error, .warning, .success) .btn:hover {
+  background-color: var(--white);
+  opacity: 1;
 }
 .container .alert,
 .container .alert-message {
@@ -5868,7 +5883,8 @@ pre.command-output {
   padding: 1.5rem !important;
 }
 [data-page="admin-services-nlbw-display"] .cbi-section > .right {
-  margin: 15px 15px 0px 0px;
+  margin: 15px 15px 0 0;
+  padding-bottom: 15px;
 }
 [data-page="admin-services-wol"] #cbi-luci-wol-defaults-_info {
   padding-bottom: var(--field-gap);

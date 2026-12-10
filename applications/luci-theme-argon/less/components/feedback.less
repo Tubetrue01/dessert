@@ -245,6 +245,7 @@
     margin: 0;
     font-size: 0.95rem;
     font-weight: 600;
+    overflow-wrap: anywhere;
 
     + * {
       margin-top: 0.5rem;
@@ -269,14 +270,30 @@
     border-radius: var(--radius-control);
     white-space: nowrap;
     cursor: pointer;
-    transition: opacity 0.15s ease;
+    transition: opacity 0.15s ease, background-color 0.15s ease;
 
     &:hover {
       opacity: 0.88;
     }
   }
-}
 
+  &:is(.danger, .error, .warning, .success) {
+    color: var(--feedback-text, --white) !important;
+    border-color: transparent;
+
+    .btn {
+      color: var(--primary);
+      background-color: var(--white);
+      font-weight: 600;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.16);
+
+      &:hover {
+        background-color: var(--white);
+        opacity: 1;
+      }
+    }
+  }
+}
 .container .alert,
 .container .alert-message {
   margin-left: 0;
