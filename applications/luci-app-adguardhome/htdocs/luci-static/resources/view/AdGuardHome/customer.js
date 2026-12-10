@@ -50,8 +50,8 @@ return view.extend({
 
         o.render = function (sectionId) {
             const container = E('div', {'class': 'cbi-value', 'style': 'display:flex; flex-direction:column; align-items:stretch;'}, [
-                E('label', {'class': 'cbi-value-title', 'style': 'width:100%; text-align:left; font-weight:bold; margin-bottom:0.5rem;'}, _('YAML configuration content')),
-                E('div', {'class': 'cbi-value-field', 'style': 'width:100%; padding:0; margin:0;'}, [
+                E('label', {'class': 'cbi-value-title', 'style': 'width:100%; text-align:left; font-weight:bold; margin-bottom:0.5rem;flex:none;'}, _('YAML configuration content')),
+                E('div', {'class': 'cbi-value-field', 'style': 'width:100%; padding:0; margin:0;flex:none;'}, [
                     E('div', {'id': 'cm6-editor-holder', 'style': 'width:100%; min-height:40rem'})
                 ])
             ]);
@@ -101,7 +101,6 @@ return view.extend({
                         if (title) title.style.display = 'none';
                         const field = container.querySelector('.cbi-value-field');
                         if (field) field.style.paddingLeft = '0';
-                        container.style.marginTop = '1rem';
                     }
                     return node;
                 });

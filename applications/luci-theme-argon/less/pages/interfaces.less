@@ -1,0 +1,65 @@
+// out: false
+
+// Network - Interfaces
+[data-page="admin-network-network"] {
+    .cbi-value-field {
+        .cbi-dynlist {
+            padding: 0 !important;
+        }
+    }
+
+  .cbi-value[data-name="ipaddr"] .cbi-value-field > div {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--control-gap);
+  }
+    .td>.ifacebadge>.cbi-tooltip-container {
+        display: flex;
+
+        img {
+            vertical-align: middle;
+        }
+    }
+
+    div[data-name="_gen_server_keypair"],
+    div[data-name="_gen_peer_keypair"],
+    div[data-name="_gen_psk"] {
+        .cbi-value-title {
+            height: 2.4rem;
+        }
+    }
+
+    #modal_overlay>.modal.cbi-modal>div>p>textarea {
+        height: 20em !important;
+        border: 1px solid var(--control-border) !important;
+        border-radius: var(--radius-control);
+    }
+
+  .cbi-section-actions {
+    .cbi-button-neutral.reconnect,
+    .cbi-button-neutral:nth-child(1) {
+      background-color: var(--blue);
+      border-color: var(--blue);
+      color: var(--white);
+    }
+
+    .cbi-button-neutral.down,
+    .cbi-button-neutral:nth-child(2) {
+      background-color: var(--red);
+      border-color: var(--red);
+      color: var(--white);
+    }
+
+    .cbi-button-action {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: var(--primary-button-text);
+    }
+
+    .cbi-button-negative {
+      background-color: var(--red);
+      border-color: var(--red);
+      color: var(--white);
+    }
+  }
+}

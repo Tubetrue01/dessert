@@ -108,7 +108,7 @@ return view.extend({
                         'class': 'cbi-input-text',
                         'readonly': true,
                         'value': `AdguardHomeWeb:${port}`,
-                        'style': 'text-align: center; cursor:pointer; color:green; font-weight:bold; width:100%;',
+                        'style': 'text-align: center; cursor:pointer; color:green; font-weight:bold;',
                         'title': _('Click to open AdGuard Home Web Interface'),
                         'click': (ev) => {
                             window.open(url, '_blank');
@@ -132,7 +132,7 @@ return view.extend({
 
             const logBox = E('textarea', {
                 'class': 'cbi-input-textarea',
-                'style': 'width:100%; height:10rem; font-family:monospace; margin-top:1rem; display:none;',
+                'style': 'height:10rem; font-family:monospace; margin-top:1rem; display:none;',
                 'readonly': true
             });
 

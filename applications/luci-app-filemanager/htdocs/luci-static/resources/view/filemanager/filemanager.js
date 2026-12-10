@@ -84,18 +84,17 @@ return L.view.extend({
             E('div',
                 {
                     'class': 'cbi-section-node',
-                    'style': 'flex-direction: row'
+                    'style': 'flex-direction: row; align-items: center; margin-bottom: 1rem;'
                 },
                 [
                     E('label', {
-                        'class': 'cbi-value',
-                        'style': 'display:inline-block; width: 8rem;',
+                        'style': 'display: inline-block; width: 8rem; padding-inline-start: var(--section-inset, 1.5rem); margin: 0;',
                     }, [_('Select a file:')]),
 
                     E('input', {
                         'type': 'file',
                         'class': 'cbi-input-file',
-                        'style': 'width: 25rem',
+                        'style': 'width: 25rem;',
                         'change': function (ev) {
                             fileInput = ev.target.files[0];
                         }
@@ -144,18 +143,17 @@ return L.view.extend({
 
             E('div', {
                 'class': 'cbi-section-node',
-                'style': 'flex-direction: row'
+                'style': 'flex-direction: row; align-items: center; margin-bottom: 1rem;'
             }, [
 
                 E('label', {
-                    'class': 'cbi-value',
-                    'style': 'display:inline-block; width: 8rem;',
+                    'style': 'display: inline-block; width: 8rem; padding-inline-start: var(--section-inset, 1.5rem); margin: 0;',
                 }, [_('Root directory:')]),
 
                 E('input', {
                     'type': 'text',
                     'class': 'cbi-input-text',
-                    'style': 'width: 25rem',
+                    'style': 'width: 25rem;',
                     'change': function (ev) {
                         downloadInput = ev.target.value;
                     }

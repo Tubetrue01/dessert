@@ -166,7 +166,7 @@ return view.extend({
 
             const logBox = E('textarea', {
                 'class': 'cbi-input-textarea',
-                'style': 'width:100%; height:10rem; font-family:monospace; margin-top:1rem; display:none;',
+                'style': 'height:10rem; font-family:monospace; margin-top:1rem; display:none;',
                 'readonly': true
             });
 
@@ -331,7 +331,6 @@ return view.extend({
                 return E('button', {
                     'class': 'cbi-button ' + className,
                     'click': ui.createHandlerFn(this, handler),
-                    'style': 'margin-bottom:1rem;'
                 }, text);
             }
 
