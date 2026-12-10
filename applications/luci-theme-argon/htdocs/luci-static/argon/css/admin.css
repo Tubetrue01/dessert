@@ -6567,6 +6567,20 @@ pre.command-output {
     max-width: 100%;
   }
 }
+@media (min-width: 769px) {
+  [data-page="admin-services-rtp2httpd"] .cbi-value[data-name="_player_warning"] {
+    padding-inline-start: calc(var(--section-inset) + var(--label-width, 13.75rem) + var(--control-gap, 1rem));
+  }
+}
+[data-page="admin-services-rtp2httpd"] .cbi-value[data-name="_player_warning"] > output {
+  display: block;
+  width: 100%;
+  max-width: var(--input-max-width, 35rem);
+}
+[data-page="admin-services-rtp2httpd"] .cbi-value[data-name="_player_warning"] .alert-message {
+  color: var(--feedback-text, --white);
+  padding: 0.75rem 1rem;
+}
 [data-page="admin-services-tailscale"] #service_status_display,
 [data-page="admin-vpn-tailscale"] #service_status_display {
   display: block;
