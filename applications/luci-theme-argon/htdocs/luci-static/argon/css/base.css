@@ -556,7 +556,7 @@
   src: local('Google Sans'), local('GoogleSans-Regular'), url('../fonts/GoogleSans-Regular.woff2') format('woff2');
   font-weight: normal;
   font-style: normal;
-  font-display: swap;
+  font-display: block;
 }
 /*  Logo Font */
 @font-face {
@@ -564,7 +564,7 @@
   src: local('TypoGraphica'), url('../fonts/TypoGraphica.woff2') format('woff2');
   font-weight: normal;
   font-style: normal;
-  font-display: swap;
+  font-display: block;
 }
 * {
   margin: 0;
@@ -1414,8 +1414,7 @@ body.argon-wallpaper #maincontent {
   transition: box-shadow 0.15s ease-out, scale 0.15s ease-out;
 }
 .login-page .login-form .form-login .cbi-button-apply:focus-visible {
-  outline: 2px solid var(--focus-ring);
-  outline-offset: 3px;
+  outline: none;
 }
 .login-page footer {
   display: none;
