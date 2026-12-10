@@ -112,7 +112,7 @@
   --action-muted-solid: #8898aa;
   --status-neutral-bg: #32325d;
   --plain-button-bg: #f0f0f0;
-  --plain-button-text: #8898aa;
+  --plain-button-text: var(--primary);
   --tab-color: var(--primary);
   --tab-item-bg: #dce3e9;
   --tab-inactive-color: #404040;
@@ -218,7 +218,6 @@
   --primary: var(--dark-primary);
   --accent-fill: var(--dark-accent-fill);
   --warning: #f6c177;
-  --danger: #ffa9ae;
   --error-text: var(--danger);
   --strength-weak-text: #ffb4ab;
   --strength-medium-text: #f5c24b;
@@ -280,7 +279,7 @@
   --progress-fill: var(--dark-progress-fill);
   --chart-series-1: #85adff;
   --chart-series-2: #64d9a3;
-  --chart-series-3: #ffa9ae;
+  --chart-series-3: #ea535c;
   --chart-series-4: #ffb789;
   --chart-series-5: #f6c177;
   --chart-area-opacity: 0.18;
@@ -306,7 +305,6 @@
   --negative-bg: var(--danger-bg);
   --reset-bg: var(--warning-bg);
   --reset-border: var(--warning-bg);
-  --reset-action-bg: var(--reset-bg);
   --success-action-bg: var(--success-bg);
   --success-action-border: var(--success-bg);
   --warning-action-bg: var(--warning-bg);
@@ -357,7 +355,6 @@
     --primary: var(--dark-primary);
     --accent-fill: var(--dark-accent-fill);
     --warning: #f6c177;
-    --danger: #ffa9ae;
     --error-text: var(--danger);
     --strength-weak-text: #ffb4ab;
     --strength-medium-text: #f5c24b;
@@ -419,7 +416,7 @@
     --progress-fill: var(--dark-progress-fill);
     --chart-series-1: #85adff;
     --chart-series-2: #64d9a3;
-    --chart-series-3: #ffa9ae;
+    --chart-series-3: #ea535c;
     --chart-series-4: #ffb789;
     --chart-series-5: #f6c177;
     --chart-area-opacity: 0.18;
@@ -445,7 +442,6 @@
     --negative-bg: var(--danger-bg);
     --reset-bg: var(--warning-bg);
     --reset-border: var(--warning-bg);
-    --reset-action-bg: var(--reset-bg);
     --success-action-bg: var(--success-bg);
     --success-action-border: var(--success-bg);
     --warning-action-bg: var(--warning-bg);

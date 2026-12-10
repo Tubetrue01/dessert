@@ -2163,6 +2163,12 @@ body:not(.Interfaces) .cbi-rowstyle-2:first-child {
   white-space: normal;
   overflow-wrap: anywhere;
 }
+.cbi-dropdown > ul > li[data-value=""] > .zonebadge,
+.cbi-dropdown > ul .zonebadge[style*="--zone-color-rgb: 219, 219, 219"],
+.cbi-dropdown > ul .zonebadge[style*="--zone-color-rgb:219,219,219"] {
+  background-color: transparent !important;
+  color: inherit !important;
+}
 .cbi-dropdown > ul .ifacebadge {
   flex-wrap: wrap;
   gap: 0.375rem;
@@ -3947,8 +3953,8 @@ pre.command-output {
   color: var(--white) !important;
 }
 [data-page="admin-system-startup"] .cbi-section-actions .cbi-button-action:nth-child(3) {
-  background-color: var(--yellow) !important;
-  border-color: var(--yellow) !important;
+  background-color: var(--red) !important;
+  border-color: var(--red) !important;
   color: var(--white) !important;
 }
 [data-page="admin-system-startup"] .cbi-section-actions .cbi-button-action:nth-child(4) {
