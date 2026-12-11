@@ -23,7 +23,7 @@ function contrast(a, b) {
 }
 
 test('generated dark roles remain readable across saturated, neutral and extreme seeds', () => {
-	const seeds = ['#000000', '#ffffff', '#ff0000', '#00ff00', '#0000ff', '#ffff00', '#00ffff', '#ff00ff', '#212121', '#483d8b', '#888888'];
+	const seeds = ['#000000', '#ffffff', '#ff0000', '#00ff00', '#0000ff', '#ffff00', '#00ffff', '#ff00ff', '#212121', '#828282', '#888888'];
 	for (let n = 0; n < 80; n++) seeds.push('#' + ((n * 104729 + 139967) % 0x1000000).toString(16).padStart(6, '0'));
 	const palettes = evaluate('map(values, color => [dark_palette(color, false), dark_palette(color, true)])', seeds);
 	palettes.forEach((variants, index) => variants.forEach((p, custom) => {

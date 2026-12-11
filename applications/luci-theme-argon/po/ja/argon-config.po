@@ -19,8 +19,8 @@ msgid "0 transparent - 1 opaque (suggest: transparent: 0 or translucent preset: 
 msgstr "0 は透明、1 は不透明です（推奨：透明は 0、半透明は 0.5）。"
 
 #: htdocs/luci-static/resources/view/argon-config.js:220
-msgid "A HEX Color (default: #483d8b)."
-msgstr "16 進数のカラーコード（既定値：#483d8b）。"
+msgid "A HEX Color (default: #828282)."
+msgstr "16 進数のカラーコード（既定値：#828282）。"
 
 #: htdocs/luci-static/resources/view/argon-config.js:190
 msgid "A HEX color (default: #212121)."

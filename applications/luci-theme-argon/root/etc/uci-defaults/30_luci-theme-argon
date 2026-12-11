@@ -79,7 +79,7 @@ while read -r option value; do
 done <<'DEFAULTS'
 login_style classic
 primary #212121
-dark_primary #483d8b
+dark_primary #828282
 blur 10
 blur_dark 10
 transparency 0.5

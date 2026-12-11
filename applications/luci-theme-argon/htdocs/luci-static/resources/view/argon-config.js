@@ -229,8 +229,8 @@ return view.extend({
 		};
 
 		o = s.option(ColorValue, 'dark_primary', _('[Dark mode] Primary Color'),
-			_('A HEX Color (default: #483d8b).'));
-		o.default = '#483d8b';
+			_('A HEX Color (default: #828282).'));
+		o.default = '#828282';
 		o.rmempty = false;
 		o.depends('dark_primary_mode', 'custom');
 		o.retain = true;

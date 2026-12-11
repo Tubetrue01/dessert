@@ -37,7 +37,7 @@
 	const default_primary = '#212121';
 	let mode = 'normal';
 	let primary = default_primary;
-	let dark_primary = '#483d8b';
+	let dark_primary = '#828282';
 	let blur_radius = '10';
 	let blur_radius_dark = '10';
 	let blur_opacity = '0.5';

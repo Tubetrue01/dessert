@@ -21,8 +21,8 @@ msgid "0 transparent - 1 opaque (suggest: transparent: 0 or translucent preset: 
 msgstr "0 为完全透明，1 为完全不透明（建议使用 0 或 0.5）。"
 
 #: htdocs/luci-static/resources/view/argon-config.js:220
-msgid "A HEX Color (default: #483d8b)."
-msgstr "十六进制颜色值（默认：#483d8b）。"
+msgid "A HEX Color (default: #828282)."
+msgstr "十六进制颜色值（默认：#828282）。"
 
 #: htdocs/luci-static/resources/view/argon-config.js:190
 msgid "A HEX color (default: #212121)."

@@ -21,8 +21,8 @@ msgid "0 transparent - 1 opaque (suggest: transparent: 0 or translucent preset: 
 msgstr "0 transparente - 1 opaco (sugestão: transparente: 0 ou translúcido: 0.5)."
 
 #: htdocs/luci-static/resources/view/argon-config.js:220
-msgid "A HEX Color (default: #483d8b)."
-msgstr "Uma cor HEX (padrão: #483d8b)."
+msgid "A HEX Color (default: #828282)."
+msgstr "Uma cor HEX (padrão: #828282)."
 
 #: htdocs/luci-static/resources/view/argon-config.js:190
 msgid "A HEX color (default: #212121)."

@@ -19,8 +19,8 @@ msgid "0 transparent - 1 opaque (suggest: transparent: 0 or translucent preset: 
 msgstr "0 trong suốt - 1 không trong suốt (đề xuất: trong suốt: 0 hoặc bán trong suốt: 0.5)."
 
 #: htdocs/luci-static/resources/view/argon-config.js:220
-msgid "A HEX Color (default: #483d8b)."
-msgstr "Mã màu HEX (mặc định: #483d8b)."
+msgid "A HEX Color (default: #828282)."
+msgstr "Mã màu HEX (mặc định: #828282)."
 
 #: htdocs/luci-static/resources/view/argon-config.js:190
 msgid "A HEX color (default: #212121)."

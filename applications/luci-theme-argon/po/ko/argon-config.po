@@ -19,8 +19,8 @@ msgid "0 transparent - 1 opaque (suggest: transparent: 0 or translucent preset: 
 msgstr "0은 투명, 1은 불투명입니다(권장: 투명은 0, 반투명은 0.5)."
 
 #: htdocs/luci-static/resources/view/argon-config.js:220
-msgid "A HEX Color (default: #483d8b)."
-msgstr "16진수 색상 코드(기본값: #483d8b)."
+msgid "A HEX Color (default: #828282)."
+msgstr "16진수 색상 코드(기본값: #828282)."
 
 #: htdocs/luci-static/resources/view/argon-config.js:190
 msgid "A HEX color (default: #212121)."
