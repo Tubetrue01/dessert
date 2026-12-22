@@ -78,6 +78,7 @@ while read -r option value; do
 		uci set "argon.@global[0].$option=$value"
 done <<'DEFAULTS'
 login_style classic
+radius_scale 1
 primary #212121
 dark_primary #828282
 blur 10
