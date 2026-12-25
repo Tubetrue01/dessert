@@ -304,7 +304,6 @@
   --wallpaper-alpha-floor: 0.75;
   --login-text: #adb5bd;
   --login-brand-color: var(--overlay-text);
-  --login-brand-font: var(--font-family-sans-serif);
   --login-input-border: #adb5bd;
   --danger-bg: #ff0080;
   --success-bg: #028453;
@@ -443,7 +442,6 @@
     --wallpaper-alpha-floor: 0.75;
     --login-text: #adb5bd;
     --login-brand-color: var(--overlay-text);
-    --login-brand-font: var(--font-family-sans-serif);
     --login-input-border: #adb5bd;
     --danger-bg: #ff0080;
     --success-bg: #028453;
